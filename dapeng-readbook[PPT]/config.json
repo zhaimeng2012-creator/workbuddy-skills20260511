@@ -1,0 +1,41 @@
+{
+  "name": "dapeng-readbook[PPT]",
+  "version": "1.0.0",
+  "description": "专门用于将书籍内容转化为高质量PPT的AI技能，确保PPT内容丰富、配色丰富、符合书籍调性、使用专业图标",
+  "author": "WorkBuddy AI Agent",
+  "created": "2026-04-05",
+  "lastUpdated": "2026-04-05",
+  "category": "presentation",
+  "tags": [
+    "ppt",
+    "presentation",
+    "book",
+    "reading",
+    "content-creation"
+  ],
+  "triggers": [
+    "制作PPT",
+    "生成PPT",
+    "书籍PPT",
+    "内容总结PPT",
+    "知识分享PPT"
+  ],
+  "features": [
+    "书籍调性理解",
+    "内容丰富度保障",
+    "配色方案设计",
+    "专业图标使用",
+    "情感导向设计"
+  ],
+  "dependencies": [
+    "python-pptx",
+    "html-ppt",
+    "image_gen",
+    "frontend-design"
+  ],
+  "files": [
+    "SKILL.md",
+    "config.json",
+    "examples.md"
+  ]
+}
